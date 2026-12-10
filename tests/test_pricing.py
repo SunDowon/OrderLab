@@ -1,8 +1,6 @@
 import pytest
 
-from orderlab.pricing import subtotal
-
-from orderlab.pricing import final_total
+from orderlab.pricing import final_total, subtotal
 
 
 def test_subtotal_normal():
@@ -30,7 +28,7 @@ def test_discount_over_100():
 
 @pytest.mark.parametrize(
     "price, qty, discount, expected",
-   [
+    [
         (10_000, 2, 0, 23_000),
         (49_999, 1, 0, 52_999),
         (50_000, 1, 0, 50_000),
